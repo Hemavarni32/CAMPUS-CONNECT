@@ -1,1 +1,1 @@
-"# Campus Voice Project" 
+"# Campus Connect Project" 
